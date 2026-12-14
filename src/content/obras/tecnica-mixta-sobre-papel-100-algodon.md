@@ -23,3 +23,5 @@ gallery:
 draft: false
 ---
 Figura angélica que sostiene universos y galaxias entre las manos. Una presencia de escala cósmica, donde la corporalidad y la inmensidad celeste confluyen.
+
+Forma parte de la serie Ángeles que explora la figura del ángel como ser liminal: presencia entre lo humano y lo divino, el cuerpo y el cielo. Figuras hieráticas que evocan la concepción rilkeana del ángel: no como mensajero amable, sino como una presencia radical, situada en el umbral entre lo humano y lo absoluto.
