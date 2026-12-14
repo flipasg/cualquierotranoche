@@ -1,8 +1,8 @@
 ---
 title: Ángel bíblico
 description: Obra original
-technique: Técnica mixta
-dimensions: 50x70
+technique: "Técnica mixta sobre papel 100% algodón "
+dimensions: 50 x 70 cm
 widthCm: 50
 heightCm: 70
 status: disponible
