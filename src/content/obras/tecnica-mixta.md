@@ -1,8 +1,6 @@
 ---
 title: Ángel bíblico
-description: >-
-  Busto fragmentado de una figura angélica. Ojos dispuestos sobre las alas y
-  formas abstractas que irrumpen en la carne.
+description: Obra original
 technique: Técnica mixta
 dimensions: 50x70
 widthCm: 50
@@ -26,3 +24,4 @@ gallery:
     alt: angel biblico junto a otra obra colgado en un salon
 draft: false
 ---
+Busto fragmentado de una figura angélica. Ojos dispuestos sobre las alas y formas abstractas que irrumpen en la carne.
