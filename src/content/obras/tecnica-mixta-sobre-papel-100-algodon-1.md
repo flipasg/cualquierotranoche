@@ -1,5 +1,5 @@
 ---
-title: Angel pescador
+title: Ángel pescador
 description: obra original
 technique: "Técnica mixta sobre papel 100% algodón "
 dimensions: 50 x 70 cm
