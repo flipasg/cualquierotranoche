@@ -7,7 +7,7 @@ widthCm: 12.5
 heightCm: 17.5
 status: vendida
 priceEur: 120
-showPrice: true
+showPrice: false
 collection: collage
 cover: /uploads/collage-10.jpg
 coverAlt: >-
