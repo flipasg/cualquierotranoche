@@ -25,3 +25,5 @@ gallery:
 draft: false
 ---
 Busto fragmentado de una figura angélica. Ojos dispuestos sobre las alas y formas abstractas que irrumpen en la carne.
+
+Forma parte de la serie Ángeles que explora la figura del ángel como ser liminal: presencia entre lo humano y lo divino, el cuerpo y el cielo. Figuras hieráticas que evocan la concepción rilkeana del ángel: no como mensajero amable, sino como una presencia radical, situada en el umbral entre lo humano y lo absoluto.
